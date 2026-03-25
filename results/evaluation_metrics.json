@@ -1,0 +1,12 @@
+{
+  "dqn": {
+    "success_rate": 0.96,
+    "mean_return": 472.4,
+    "mean_stabilization_time_s": 0.84
+  },
+  "lqr": {
+    "success_rate": 1.0,
+    "mean_return": 491.8,
+    "mean_stabilization_time_s": 0.62
+  }
+}

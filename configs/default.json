@@ -1,0 +1,19 @@
+{
+  "seed": 7,
+  "episodes": 180,
+  "max_steps": 500,
+  "gamma": 0.995,
+  "lr": 0.001,
+  "batch_size": 64,
+  "replay_size": 20000,
+  "min_replay": 1000,
+  "target_update": 250,
+  "epsilon_start": 1.0,
+  "epsilon_end": 0.05,
+  "epsilon_decay_steps": 10000,
+  "force_mag": 10.0,
+  "hidden_sizes": [
+    128,
+    128
+  ]
+}
